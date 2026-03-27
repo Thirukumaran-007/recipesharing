@@ -1,0 +1,12 @@
+node_modules
+/dist
+.vscode
+.DS_Store
+*.log
+.env
+.env.*
+
+# SQLite database (local)
+recipes.db
+recipes.db-shm
+recipes.db-wal
